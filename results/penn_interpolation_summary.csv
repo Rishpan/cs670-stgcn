@@ -1,0 +1,9 @@
+corruption,severity,Joint-only ST-GCN,"Three-stream, gated","Three-stream, ungated",Ungated + interpolation
+clean,0.0,97.65,99.06,98.78,98.22
+frame_occlusion,0.2,95.56,98.56,97.4,97.44
+frame_occlusion,0.4,94.47,97.9,96.59,95.78
+frame_occlusion,0.6,90.78,97.06,93.46,94.0
+frame_occlusion,0.8,82.36,93.37,87.4,88.59
+limb_dropout,1.0,97.15,98.69,98.34,97.0
+limb_dropout,2.0,92.59,96.53,95.62,92.9
+limb_dropout,3.0,82.93,92.09,88.99,83.61

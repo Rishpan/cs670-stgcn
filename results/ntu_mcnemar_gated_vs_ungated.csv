@@ -1,0 +1,13 @@
+corruption,severity,only_first_right,only_second_right,p_value,verdict
+clean,0.0,725,556,2.5968765537505153e-06,first better
+jitter,0.05,632,1048,2.509234429806518e-24,second better
+jitter,0.1,424,1064,1.2953189843770486e-63,second better
+jitter,0.2,294,687,6.597797092365252e-37,second better
+jitter,0.3,244,359,3.227280815544374e-06,second better
+limb_dropout,1.0,739,555,3.4787543810448843e-07,first better
+limb_dropout,2.0,703,495,2.0325659527252327e-09,first better
+limb_dropout,3.0,587,397,1.5093988935144032e-09,first better
+frame_occlusion,0.2,1078,596,2.4536847973262167e-32,first better
+frame_occlusion,0.4,1258,614,6.003252118457622e-51,first better
+frame_occlusion,0.6,1287,624,7.499721014388171e-53,first better
+frame_occlusion,0.8,1243,567,4.952886152489765e-58,first better

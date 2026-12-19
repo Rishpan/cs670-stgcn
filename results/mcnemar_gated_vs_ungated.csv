@@ -1,0 +1,25 @@
+comparison,corruption,severity,only_gated_right,only_ungated_right,p_value,verdict
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",clean,0.0,11,6,0.332305908203125,no significant difference
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",jitter,0.05,19,20,1.0,no significant difference
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",jitter,0.1,41,29,0.18821620302302766,no significant difference
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",jitter,0.2,204,210,0.8059222563609455,no significant difference
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",jitter,0.3,328,415,0.0015873691578223831,ungated better
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",limb_dropout,1.0,14,15,1.0,no significant difference
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",limb_dropout,2.0,42,39,0.8243132151052083,no significant difference
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",limb_dropout,3.0,118,61,2.4536179869699434e-05,gated better
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",frame_occlusion,0.2,19,13,0.37708558747544885,no significant difference
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",frame_occlusion,0.4,47,32,0.11466035574580133,no significant difference
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",frame_occlusion,0.6,111,48,6.351657812298196e-07,gated better
+"4 · Gated, NTU pretrained  vs  3 · 3-stream, NTU pretrained",frame_occlusion,0.8,191,83,5.789337115393856e-11,gated better
+"Gated, scratch  vs  2 · 3-stream, scratch",clean,0.0,17,8,0.10775214433670044,no significant difference
+"Gated, scratch  vs  2 · 3-stream, scratch",jitter,0.05,99,43,2.957904719976904e-06,gated better
+"Gated, scratch  vs  2 · 3-stream, scratch",jitter,0.1,77,50,0.020680784018917507,gated better
+"Gated, scratch  vs  2 · 3-stream, scratch",jitter,0.2,60,225,1.2690857061577897e-23,ungated better
+"Gated, scratch  vs  2 · 3-stream, scratch",jitter,0.3,163,483,1.1167901652625556e-37,ungated better
+"Gated, scratch  vs  2 · 3-stream, scratch",limb_dropout,1.0,21,10,0.07075554598122835,no significant difference
+"Gated, scratch  vs  2 · 3-stream, scratch",limb_dropout,2.0,68,39,0.006517764631278951,gated better
+"Gated, scratch  vs  2 · 3-stream, scratch",limb_dropout,3.0,199,100,1.0736641227918681e-08,gated better
+"Gated, scratch  vs  2 · 3-stream, scratch",frame_occlusion,0.2,44,7,1.2115257419509362e-07,gated better
+"Gated, scratch  vs  2 · 3-stream, scratch",frame_occlusion,0.4,65,23,8.50110761369032e-06,gated better
+"Gated, scratch  vs  2 · 3-stream, scratch",frame_occlusion,0.6,147,32,8.15506033000325e-19,gated better
+"Gated, scratch  vs  2 · 3-stream, scratch",frame_occlusion,0.8,263,72,1.0744754326858553e-26,gated better

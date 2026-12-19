@@ -1,0 +1,13 @@
+group,model,clips,top1
+0–10,Joint-only ST-GCN,249,98.53
+10–25,Joint-only ST-GCN,385,97.84
+25–40,Joint-only ST-GCN,275,97.94
+40–100,Joint-only ST-GCN,157,95.33
+0–10,"Three-stream, ungated",249,99.73
+10–25,"Three-stream, ungated",385,98.87
+25–40,"Three-stream, ungated",275,98.42
+40–100,"Three-stream, ungated",157,97.66
+0–10,"Three-stream, gated",249,99.46
+10–25,"Three-stream, gated",385,99.31
+25–40,"Three-stream, gated",275,98.79
+40–100,"Three-stream, gated",157,98.3
